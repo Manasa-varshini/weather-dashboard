@@ -40,4 +40,7 @@ async function getWeather() {
         result.textContent = "Something went wrong. Check your internet and try again.";
         console.error(error);
     }
+    input.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") getWeather();
+    });
 }
